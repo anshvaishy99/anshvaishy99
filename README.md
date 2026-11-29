@@ -1,136 +1,141 @@
 
-<!-- ===================================================== -->
-<!-- ANSH VAISHY | FULL STACK DEVELOPER | GITHUB PROFILE -->
-<!-- ===================================================== -->
+<!-- ========================================================= -->
+<!-- ANSH VAISHY | PREMIUM FULL STACK DEVELOPER PROFILE -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0F2A4A,100:0891B2&text=ANSH%20VAISHY&fontSize=58&fontColor=FFFFFF&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=16&descAlignY=57&animation=fadeIn" alt="Ansh Vaishy Banner"/>
+<img width="100%" height="220" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F2747,100:0891B2&height=220&section=header&text=ANSH%20VAISHY&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=68&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Ansh+Vaishy+%F0%9F%91%8B;Full+Stack+Developer+in+Progress;MERN+Stack+%7C+AI+Integration;Building+Modern+Web+Applications;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+Digital+Experiences+%F0%9F%9A%80;MERN+Stack+Developer;Frontend+%2B+Backend+Engineering;Exploring+AI-Powered+Applications;Turning+Ideas+Into+Reality" />
 
 <br/><br/>
 
 <a href="https://github.com/anshvaishy99">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20Profile-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://portfolio-ansh-1.preview.emergentagent.com/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://github.com/anshvaishy99?tab=repositories">
-<img src="https://img.shields.io/badge/Projects-Explore-1E293B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Repositories-View%20Projects-164E63?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=anshvaishy99&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=anshvaishy99&label=PROFILE%20VIEWS&color=0891B2&style=flat-square"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
 
-Hello! I'm **Ansh Vaishy**, a Computer Science Engineering student and aspiring Full Stack Developer who loves transforming ideas into functional digital experiences.
+### ABOUT ME
 
-I enjoy developing modern web applications, exploring backend technologies, integrating AI capabilities, and solving real-world problems through code.
+**A Developer. A Problem Solver. A Continuous Learner.**
 
-- 🎓 B.Tech in Computer Science & Engineering
-- 💻 Focused on Full Stack Web Development
-- ⚡ Building applications using the MERN Stack
-- 🤖 Exploring AI-powered applications and API integrations
-- 🔧 Interested in Backend Development, REST APIs and Database Design
-- 🌱 Continuously learning new technologies and development practices
-- 🤝 Open to internships, collaborations and open-source contributions
+</div>
 
-### My Developer Mindset
+I'm **Ansh Vaishy**, a Computer Science Engineering student passionate about designing, developing and building modern software applications.
 
-> Learn the fundamentals. Build real projects. Solve meaningful problems. Keep improving.
+I enjoy working across the frontend and backend, exploring new technologies and transforming practical ideas into functional digital products.
+
+- 🎓 B.Tech Computer Science & Engineering
+- 💻 Aspiring Full Stack Developer
+- ⚡ Primary focus: MERN Stack Development
+- 🤖 Exploring AI integrations and intelligent applications
+- 🧩 Interested in software architecture and problem solving
+- 🌱 Always learning, building and improving
 
 ---
 
-## 💻 Tech Stack & Technologies
+## ⚡ TECH ARSENAL
 
-### 🎨 Frontend Development
+<div align="center">
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" alt="Frontend Stack"/>
+### FRONTEND ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark" />
+
+<br/><br/>
+
+### BACKEND ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python&theme=dark" />
+
+<br/><br/>
+
+### DATABASE & TOOLS
+
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite,git,github,vscode,postman&theme=dark" />
+
+<br/><br/>
+
+### EXPLORING NEXT
+
+<img src="https://skillicons.dev/icons?i=typescript,nextjs,docker&theme=dark" />
+
 </div>
+
+---
+
+## 🧠 DEVELOPMENT FOCUS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Frontend Development
+
+Building responsive and interactive interfaces.
+
+- React.js
+- JavaScript
+- Responsive Design
+- Component Architecture
+- API Integration
+
+</td>
+<td width="50%" valign="top">
 
 ### ⚙️ Backend Development
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,python&theme=dark" alt="Backend Stack"/>
-</div>
+Creating application logic and server-side systems.
 
-### 🗄️ Database Technologies
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,sqlite&theme=dark" alt="Database Stack"/>
-</div>
-
-### 🛠️ Tools & Development Environment
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark" alt="Development Tools"/>
-</div>
-
-### 🔭 Currently Exploring
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=typescript,nextjs,docker&theme=dark" alt="Currently Exploring"/>
-</div>
-
----
-
-## 🧠 What I Work On
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Frontend Engineering
-
-- Responsive web interfaces
-- React component architecture
-- Modern UI/UX
-- Interactive applications
-- API integration
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ Backend Engineering
-
-- Node.js & Express
-- REST API development
-- Authentication systems
-- MongoDB integration
-- Server-side logic
+- Node.js
+- Express.js
+- REST APIs
+- Authentication
+- Server-side Development
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Integration
+### 🗄️ Database Engineering
 
-- AI-powered applications
-- LLM API integration
-- Intelligent assistants
-- Automation workflows
+Organizing and managing application data.
+
+- MongoDB
+- SQLite
+- Database Design
+- Data Management
 
 </td>
 <td width="50%" valign="top">
 
-### 🗄️ Database & Systems
+### 🤖 AI & Innovation
 
-- Database design
-- CRUD operations
-- Data management
-- Application architecture
+Exploring intelligent software applications.
+
+- AI API Integration
+- AI Assistants
+- Automation
+- Intelligent Applications
 
 </td>
 </tr>
@@ -138,69 +143,68 @@ I enjoy developing modern web applications, exploring backend technologies, inte
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 SELECTED PROJECTS
+
+<div align="center">
+
+*Some of the projects I'm building and exploring.*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚀 AICSP</h3>
+### 01. AICSP
 
 **Academia–Industry Collaboration & Skill Intelligence Platform**
 
-A platform designed to bridge academic learning and industry requirements through skill-focused collaboration.
+A platform concept focused on connecting academic learning with industry skill requirements.
 
-**Technologies:**
 `React` `Node.js` `Express` `MongoDB`
 
-<a href="https://github.com/anshvaishy99/AICSP">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/anshvaishy99/AICSP">↗ EXPLORE PROJECT</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🤖 College AI Assistant</h3>
+### 02. College AI Assistant
 
-An AI-powered college assistant exploring document processing, attendance calculations and intelligent responses.
+**Intelligent College Assistance System**
 
-**Technologies:**
+An AI-powered assistant exploring document processing, attendance calculations and intelligent responses.
+
 `Python` `FastAPI` `Gemini API`
 
-<a href="https://github.com/anshvaishy99/college-ai-assistant">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/anshvaishy99/college-ai-assistant">↗ EXPLORE PROJECT</a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>📚 Flashcard Generator</h3>
+### 03. Flashcard Generator
 
-A learning application focused on generating and organizing flashcards to make revision easier.
+**Smart Learning & Revision Application**
 
-**Technologies:**
+A learning application focused on generating and organizing flashcards for effective revision.
+
 `Python` `AI Integration`
 
-<a href="https://github.com/anshvaishy99/flashcard">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/anshvaishy99/flashcard">↗ EXPLORE PROJECT</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎓 CampusHub</h3>
+### 04. CampusHub
 
-A student dashboard concept designed to organize useful academic information and student-focused tools.
+**Student Dashboard Interface**
 
-**Technologies:**
+A student dashboard concept designed to organize useful academic information and student tools.
+
 `HTML` `CSS` `JavaScript`
 
-<a href="https://github.com/anshvaishy99/student-dashboard">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/anshvaishy99/student-dashboard">↗ EXPLORE PROJECT</a>
 
 </td>
 </tr>
@@ -208,77 +212,75 @@ A student dashboard concept designed to organize useful academic information and
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GITHUB PERFORMANCE
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshvaishy99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshvaishy99&show_icons=true&hide_border=true&theme=tokyonight&bg_color=020617&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshvaishy99&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=CBD5E1&langs_count=8" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshvaishy99&layout=compact&hide_border=true&theme=tokyonight&bg_color=020617&title_color=22D3EE&text_color=CBD5E1&langs_count=8"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=anshvaishy99&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=anshvaishy99&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/anshvaishy99/anshvaishy99/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/anshvaishy99/anshvaishy99/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🎯 My Current Goals
+## 🎯 THE ROAD AHEAD
 
-- [x] Learn HTML, CSS and JavaScript fundamentals
-- [x] Build projects using React
-- [x] Explore Node.js and MongoDB
-- [ ] Master Full Stack Development
-- [ ] Improve Data Structures & Algorithms
-- [ ] Build scalable real-world applications
-- [ ] Contribute to open-source projects
-- [ ] Grow as a professional Software Engineer
+<div align="center">
+
+| AREA | CURRENT DIRECTION |
+|:---|:---|
+| Frontend | React.js & Modern UI |
+| Backend | Node.js & Express |
+| Database | MongoDB & Database Design |
+| AI | Intelligent Application Development |
+| Engineering | Problem Solving & DSA |
+| Career | Full Stack Software Engineering |
+
+</div>
 
 ---
 
-## 👨‍💻 Developer Profile
+## 💡 DEVELOPER PHILOSOPHY
 
 <div align="center">
+
+### "Great software starts with curiosity and grows through consistency."
+
+<br/>
 
 ```javascript
-const anshVaishy = {
+const developer = {
     name: "Ansh Vaishy",
     role: "Full Stack Developer",
     education: "B.Tech CSE",
 
-    primaryStack: [
-        "React.js",
-        "Node.js",
-        "Express.js",
-        "MongoDB"
-    ],
-
-    programming: [
-        "JavaScript",
-        "Python"
-    ],
+    stack: ["React", "Node.js", "Express", "MongoDB"],
 
     interests: [
-        "Full Stack Development",
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "Software Engineering"
+        "Software Engineering",
+        "Web Development",
+        "Backend Systems",
+        "Artificial Intelligence"
     ],
 
-    currentFocus: "Building real-world applications",
+    mission: "Build useful technology that solves real problems.",
 
-    philosophy: "Build. Break. Learn. Improve."
+    mindset: "Think. Build. Learn. Repeat."
 };
 ```
 
@@ -286,11 +288,11 @@ const anshVaishy = {
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 CONNECT WITH ME
 
 <div align="center">
 
-I'm always interested in connecting with developers, learning from new experiences and collaborating on meaningful projects.
+**Let's connect, collaborate and build something meaningful.**
 
 <br/>
 
@@ -304,18 +306,18 @@ I'm always interested in connecting with developers, learning from new experienc
 
 <br/><br/>
 
-### Open to:
-
-`Internships` `Collaborations` `Open Source` `Learning Opportunities`
+`OPEN TO INTERNSHIPS` · `COLLABORATIONS` · `OPEN SOURCE`
 
 <br/>
 
-### BUILD • LEARN • INNOVATE
+### BUILD WITH PURPOSE. CODE WITH PASSION.
 
-**Thanks for visiting my profile! 🚀**
+**Thanks for visiting! 🚀**
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:0F2A4A,100:020617" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0F2747,100:020617&height=120&section=footer"/>
 
-<!-- END OF README -->
+<!-- ========================================================= -->
+<!-- END OF ANSH VAISHY PROFILE README -->
+<!-- ========================================================= -->
